@@ -717,6 +717,23 @@ footer.sticky-bottom {
 
 // Publications
 
+.scholar-badge {
+  display: inline-block;
+  background-color: var(--global-theme-color);
+  padding-left: 1rem;
+  padding-right: 1rem;
+  text-decoration: none;
+
+  a {
+    color: white;
+
+    &:hover {
+      text-decoration: none;
+      color: white;
+    }
+  }
+}
+
 .publications {
   margin-top: 2rem;
 

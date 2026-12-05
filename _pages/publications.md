@@ -9,6 +9,30 @@ nav_order: 1
 ---
 
 <!-- _pages/publications.md -->
+
+<div class="publications">
+  <ol class="bibliography" style="list-style: none; padding: 0;">
+    <li>
+      <div class="abbr">
+        <abbr class="badge" style="margin-right: 10px;">
+          <a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}" target="_blank" rel="noopener">Google Scholar</a>
+        </abbr>
+        <abbr class="badge" style="margin-right: 10px;">
+          <a href="https://ieeexplore.ieee.org/author/37087102280" target="_blank" rel="noopener">IEEE Xplore</a>
+        </abbr>
+        <abbr class="badge" style="margin-right: 10px;">
+          <a href="https://arxiv.org/search/?query=Jason+M.+Merlo&searchtype=author" target="_blank" rel="noopener">arXiv</a>
+        </abbr>
+        <abbr class="badge" style="margin-right: 10px;">
+          <a href="https://orcid.org/{{ site.data.socials.orcid_id }}" target="_blank" rel="noopener">ORCiD</a>
+        </abbr>
+      </div>
+    </li>
+  </ol>
+</div>
+
+
+
 <div class="publications">
 
 {%- for y in page.years %}
